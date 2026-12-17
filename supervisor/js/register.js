@@ -2,7 +2,7 @@
 function setUrl(input_id)
 {
   let param_uuid = getParam("game_id");
-  const url_players = "https://matchey.github.io/BGC/players?game_id=" + param_uuid;
+  const url_players = "https://bgc.matchey.app/players?game_id=" + param_uuid;
   document.getElementById(input_id).value = url_players;
 }
 
